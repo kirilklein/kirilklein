@@ -2,31 +2,47 @@
 <h3 align="center">ML Engineer · NLP & LLMs · Causal Inference · PhD</h3>
 
 <p align="center">
-  <a href="https://kirilklein.github.io/" title="Website"><img src="https://img.shields.io/badge/Website-222222?style=flat-square&logo=githubpages&logoColor=white" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/kiril-klein-phd-574809211" title="LinkedIn Profile"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <strong><a href="https://kirilklein.github.io/">Visit Website</a></strong>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kiril-klein" title="LinkedIn Profile"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://scholar.google.com/citations?user=8k9TwncAAAAJ&hl=en&oi=ao" title="Google Scholar Profile"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
   <a href="mailto:kiril.vadimovic.klein@gmail.com" title="Email"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p align="center">
-  I build ML systems end to end, from data preparation and training to deployment and evaluation.<br>
-  My work spans NLP and LLMs, transformers for longitudinal health records, and causal inference.<br>
-  I like open-source tools that make hard methods easier to apply and explore.
-</p>
+I build ML systems from research to production. At Aiomic, I designed and built the ML system for clinical document analysis from scratch. During my PhD at the University of Copenhagen, I developed transformer-based methods for causal inference using health records from more than 2 million patients.
 
 ---
 
-## Open source
+## Selected projects
 
-- **[Causal Sandbox](https://kirilklein.github.io/causal-sandbox/)** ([source](https://github.com/kirilklein/causal-sandbox)): learn causal inference in the browser. Guided lessons and a simulator with confounders, mediators, colliders and six estimators, checked against the known true effect.
-- **[CausalEstimate](https://kirilklein.github.io/CausalEstimate/)** ([source](https://github.com/kirilklein/CausalEstimate)): a Python library for treatment-effect estimation from propensity scores and outcome predictions. IPW, AIPW, TMLE, matching, bootstrap confidence intervals.
-- **[BONSAI](https://github.com/FGA-DIKU/BONSAI)** and **[BONSAI Causal](https://github.com/kirilklein/bonsai-causal)**: a framework for training transformers on electronic health records, and its extension for causal effect estimation. Main developer.
-- **[statsmodels](https://github.com/statsmodels/statsmodels/pulls?q=is%3Apr+author%3Akirilklein+is%3Amerged)**: four merged pull requests to `TreatmentEffect`, adding overlap and balance diagnostics and ATET/ATC for AIPW, and fixing propensity clipping and the GMM moment conditions.
+### BONSAI & BONSAI Causal
+
+I’m the main developer of BONSAI, a framework for training and evaluating transformers on electronic health records, and BONSAI Causal, its extension for estimating treatment effects. Together they cover the workflow from preparing longitudinal patient records to training models for clinical prediction and using their predictions to estimate treatment effects.
+
+[BONSAI source](https://github.com/FGA-DIKU/BONSAI) · [BONSAI Causal source](https://github.com/kirilklein/bonsai-causal)
+
+### CausalEstimate
+
+I built CausalEstimate so researchers can estimate treatment effects using propensity scores and outcome predictions from models they’ve already fitted. The Python library takes those predictions as columns in a pandas DataFrame and supports doubly robust estimation, matching and bootstrap confidence intervals.
+
+[Documentation](https://kirilklein.github.io/CausalEstimate/) · [Source](https://github.com/kirilklein/CausalEstimate)
+
+### Causal Sandbox
+
+I built Causal Sandbox to teach causal inference through experiments you can run in your browser. Change how treatment is assigned in a simulated population, then compare six estimators against the known treatment effect.
+
+[Try it](https://kirilklein.github.io/causal-sandbox/) · [Source](https://github.com/kirilklein/causal-sandbox)
+
+## Upstream contributions
+
+**statsmodels** merged four of my contributions to treatment-effect estimation, covering diagnostics, additional estimands and numerical correctness. [View merged pull requests](https://github.com/statsmodels/statsmodels/pulls?q=is%3Apr+author%3Akirilklein+is%3Amerged)
 
 ## Work
 
-- **Machine Learning Engineer, [Aiomic](https://www.aiomic.com/)** (Copenhagen, 2025 to now). Designed and built the ML system for clinical document analysis from scratch and brought it into production. It combines gradient boosting, fine-tuned encoder transformers and LLMs in one workflow, and returns the supporting document excerpts for specialist review.
-- **PhD, University of Copenhagen** (2022 to 2026). *[Scalable Causal Inference on Electronic Health Records Using Transformers](https://kirilklein.github.io/assets/Kiril_Klein_PhD_Thesis.pdf).* A method for estimating causal drug effects from the longitudinal records of more than 2 million patients, built for drug-safety screening in PHAIR, a project involving the Danish Medicines Agency.
+- **Machine Learning Engineer, [Aiomic](https://www.aiomic.com/)** (Copenhagen, started 2025). I brought a clinical NLP workflow into production that combines gradient boosting, fine-tuned encoder transformers and LLMs. Specialists can review the document excerpts that support each prediction.
+- **PhD, University of Copenhagen** (2022–2026). I developed methods for drug-safety screening in PHAIR, a project involving the Danish Medicines Agency. [Read the PhD thesis](https://kirilklein.github.io/assets/Kiril_Klein_PhD_Thesis.pdf).
 
 ## Selected publications
 
